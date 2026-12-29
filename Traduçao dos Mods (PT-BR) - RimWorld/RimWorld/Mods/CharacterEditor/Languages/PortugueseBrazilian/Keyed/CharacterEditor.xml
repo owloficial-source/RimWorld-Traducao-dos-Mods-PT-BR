@@ -34,7 +34,6 @@
   <LOAD>Carregar</LOAD>
   <LOADSLOT>Carregar espaço</LOADSLOT>
   <SAVE>Salvar</SAVE>
-  <SAVE2>Salvar</SAVE2>
   <SAVESLOT>Salvar espaço</SAVESLOT>
   <SETTINGSSAVED>Configurações salvas</SETTINGSSAVED>
   <RESET>Redefinir</RESET>
@@ -144,10 +143,9 @@
   <NOT_COMPATIBLE_APPAREL>Vestimenta incompatível</NOT_COMPATIBLE_APPAREL>
   <OUTFITTAGS>Etiquetas de traje</OUTFITTAGS>
   <WEAPONTAGS>Etiquetas de armas</WEAPONTAGS>
-  <RANGED>A distância</RANGED>
+  <RANGED>À distância</RANGED>
   <MELEE>Corpo a corpo</MELEE>
   <ADD_APPAREL>Adicionar vestimenta</ADD_APPAREL>
-  <ADD_WEAPON>Adicionar arma</ADD_WEAPON>
   <ADD_ITEM>Adicionar item</ADD_ITEM>
   <PLACE_ITEM>Colocar item</PLACE_ITEM>
   <COPYWEAPON>Copiar arma</COPYWEAPON>
@@ -163,7 +161,7 @@
   <MEDICATE>Medicar</MEDICATE>
   <HURT>Ferir</HURT>
   <ANAESTHETIZE>Anestesiar</ANAESTHETIZE>
-  <STERILIZE>esterilizar</STERILIZE>
+  <STERILIZE>Esterilizar</STERILIZE>
   <PREVENTPERMANENTWOUNDS>Prevenir ferimentos permanentes</PREVENTPERMANENTWOUNDS>
   <REMOVE_HEDIFF>Remover afecção</REMOVE_HEDIFF>
   <REMOVE>Remover</REMOVE>
@@ -267,6 +265,147 @@
   <O_FORCEIMAGE>Atualizar imagem constantemente</O_FORCEIMAGE>
   <O_EDITALLPAWNS>Permitir editar todos os personagens no mapa</O_EDITALLPAWNS>
   <O_SETTODEFAULT>Restaurar padrões</O_SETTODEFAULT>
+
+  <!-- Descrições das opções -->
+  <O_DESC_PAUSEGAME>Editar personagens enquanto o jogo está pausado.</O_DESC_PAUSEGAME>
+  <O_DESC_PAWNLIST>Mostrar a lista de personagens no editor.</O_DESC_PAWNLIST>
+  <O_DESC_EDITTABS>Mostrar as abas do editor.</O_DESC_EDITTABS>
+  <O_DESC_MINI>Usar a visão reduzida do editor.</O_DESC_MINI>
+  <O_DESC_SHOWINMAINTABS>Mostrar o editor nas abas principais.</O_DESC_SHOWINMAINTABS>
+  <O_DESC_DISABLEOBJ>Ocultar objetos no menu Arquitetura.</O_DESC_DISABLEOBJ>
+  <O_DESC_NUMSLOTS>Definir a quantidade de espaços personalizados.</O_DESC_NUMSLOTS>
+  <O_DESC_NUMCAPSULE>Definir a quantidade de compartimentos.</O_DESC_NUMCAPSULE>
+  <O_DESC_STACKLIMIT>Definir o limite de itens em uma pilha.</O_DESC_STACKLIMIT>
+  <O_DESC_RESOLUTION>Definir a resolução das imagens geradas.</O_DESC_RESOLUTION>
+  <O_DESC_SHORTNAME>Mostrar o nome abreviado dos personagens.</O_DESC_SHORTNAME>
+  <O_DESC_SORTEDPAWNLIST>Ordenar a lista de personagens.</O_DESC_SORTEDPAWNLIST>
+  <O_DESC_MOREPAWNNAMES>Usar os arquivos adicionais de nomes.</O_DESC_MOREPAWNNAMES>
+  <O_DESC_STAYINCASCET>Permitir que os personagens permaneçam na cápsula.</O_DESC_STAYINCASCET>
+  <O_DESC_SHOWDEADLOGO>Mostrar o símbolo de personagem morto.</O_DESC_SHOWDEADLOGO>
+  <O_DESC_SHOWWEAPON>Mostrar armas na visão padrão.</O_DESC_SHOWWEAPON>
+  <O_DESC_CREATENOINV>Criar personagens com o inventário vazio.</O_DESC_CREATENOINV>
+  <O_DESC_CREATENOWEAPON>Criar personagens sem arma inicial.</O_DESC_CREATENOWEAPON>
+  <O_DESC_CREATENUDE>Criar personagens sem roupas.</O_DESC_CREATENUDE>
+  <O_DESC_CREATERACESPECIFIC>Criar personagens com roupas específicas da raça.</O_DESC_CREATERACESPECIFIC>
+  <O_DESC_HDR>Usar o modo de cor ARGB/HDR.</O_DESC_HDR>
+  <O_DESC_CUSTOMCOLOR>Permitir cores personalizadas ampliadas.</O_DESC_CUSTOMCOLOR>
+  <O_DESC_EXTENDEDCOLORS>Permitir o uso de cores ampliadas.</O_DESC_EXTENDEDCOLORS>
+  <O_DESC_AUTOSAVECOLORS>Salvar alterações de cor automaticamente.</O_DESC_AUTOSAVECOLORS>
+  <O_DESC_AUTOMOVEINCOMPATIBLE>Mover vestimenta incompatível para o inventário.</O_DESC_AUTOMOVEINCOMPATIBLE>
+  <O_DESC_DOAPPARELCHECK>Verificar a compatibilidade das texturas de vestimenta.</O_DESC_DOAPPARELCHECK>
+  <O_DESC_USEALTERNATIVEHEADFINDER>Usar o método alternativo para localizar cabeças.</O_DESC_USEALTERNATIVEHEADFINDER>
+  <O_DESC_USERIMWORLDPAWNGENERATOR>Usar o gerador de personagens do RimWorld.</O_DESC_USERIMWORLDPAWNGENERATOR>
+  <O_DESC_FORCEIMAGE>Atualizar a imagem do personagem continuamente.</O_DESC_FORCEIMAGE>
+  <O_DESC_EDITALLPAWNS>Permitir a edição de todos os personagens presentes no mapa.</O_DESC_EDITALLPAWNS>
+  <O_DESC_HOTKEY>Definir a tecla de atalho do editor.</O_DESC_HOTKEY>
+  <O_DESC_HOTKEYEDITOR>Abrir o editor com esta tecla de atalho.</O_DESC_HOTKEYEDITOR>
+  <O_DESC_HOTKEYTELEPORT>Teletransportar com esta tecla de atalho.</O_DESC_HOTKEYTELEPORT>
+  <O_DESC_KEYCODE>Definir o código da tecla de atalho.</O_DESC_KEYCODE>
+  <O_DESC_MAPSIZE>Definir o tamanho do mapa utilizado pelo editor.</O_DESC_MAPSIZE>
+  <O_DESC_PAWNSLOT>Selecionar o espaço de personagem.</O_DESC_PAWNSLOT>
+  <O_DESC_SHOWBODYSIZEGENES>Mostrar genes de tamanho corporal.</O_DESC_SHOWBODYSIZEGENES>
+  <O_DESC_SHOWBUTTONINSTARTING>Mostrar o botão do editor na tela inicial.</O_DESC_SHOWBUTTONINSTARTING>
+  <O_DESC_SHOWICONINSTARTING>Mostrar o ícone do editor na tela inicial.</O_DESC_SHOWICONINSTARTING>
+  <O_DESC_USEFIXEDSHADER>Usar o shader fixo para renderização.</O_DESC_USEFIXEDSHADER>
+  <O_DESC_CHAOSABILITY>Permitir o uso da habilidade caótica.</O_DESC_CHAOSABILITY>
+  <O_DESC_CHARACTEREDITORUI>Personalizar a interface do Editor de Personagens.</O_DESC_CHARACTEREDITORUI>
+  <O_DESC_COMPCOLORABLE>Permitir componentes com cores personalizáveis.</O_DESC_COMPCOLORABLE>
+  <O_DESC_SAVEDARMORCHANGES>Manter as alterações de armadura ao salvar.</O_DESC_SAVEDARMORCHANGES>
+  <O_DESC_SAVEDGENECHANGES>Manter as alterações genéticas ao salvar.</O_DESC_SAVEDGENECHANGES>
+  <O_DESC_SAVEDITEMCHANGES>Manter as alterações de itens ao salvar.</O_DESC_SAVEDITEMCHANGES>
+  <O_DESC_SAVEDLSCHANGES>Manter as alterações de estágio de vida ao salvar.</O_DESC_SAVEDLSCHANGES>
+  <O_DESC_SAVEDWEAPONCHANGES>Manter as alterações de armas ao salvar.</O_DESC_SAVEDWEAPONCHANGES>
+  <O_DESC_SHOWPAWNLIST>Mostrar a lista de personagens no editor.</O_DESC_SHOWPAWNLIST>
+  <O_CHAOSABILITY>Habilidade caótica</O_CHAOSABILITY>
+  <O_CHARACTEREDITORUI>Interface do editor</O_CHARACTEREDITORUI>
+  <O_COMPCOLORABLE>Componentes colorizáveis</O_COMPCOLORABLE>
+  <O_COPYTOCLIPBOARD>Copiar para a área de transferência</O_COPYTOCLIPBOARD>
+  <O_HOTKEYEDITOR>Atalho do editor</O_HOTKEYEDITOR>
+  <O_HOTKEYTELEPORT>Atalho de teletransporte</O_HOTKEYTELEPORT>
+  <O_MAPSIZE>Tamanho do mapa</O_MAPSIZE>
+  <O_PAWNSLOT>Espaço de personagem</O_PAWNSLOT>
+  <O_SAVEDARMORCHANGES>Salvar alterações de armadura</O_SAVEDARMORCHANGES>
+  <O_SAVEDGENECHANGES>Salvar alterações genéticas</O_SAVEDGENECHANGES>
+  <O_SAVEDITEMCHANGES>Salvar alterações de itens</O_SAVEDITEMCHANGES>
+  <O_SAVEDLSCHANGES>Salvar alterações de estágio de vida</O_SAVEDLSCHANGES>
+  <O_SAVEDWEAPONCHANGES>Salvar alterações de armas</O_SAVEDWEAPONCHANGES>
+  <O_SHOWBODYSIZEGENES>Mostrar genes de tamanho corporal</O_SHOWBODYSIZEGENES>
+  <O_SHOWBUTTONINSTARTING>Mostrar botão na tela inicial</O_SHOWBUTTONINSTARTING>
+  <O_SHOWICONINSTARTING>Mostrar ícone na tela inicial</O_SHOWICONINSTARTING>
+  <O_USEFIXEDSHADER>Usar shader fixo</O_USEFIXEDSHADER>
+  <O_USESORTEDPAWNLIST>Usar lista de personagens ordenada</O_USESORTEDPAWNLIST>
+  <CREATENOINV>Criar sem inventário</CREATENOINV>
+  <CREATENOWEAPON>Criar sem arma inicial</CREATENOWEAPON>
+  <CREATENUDE>Criar nu</CREATENUDE>
+  <CREATERACESPECIFIC>Criar roupas específicas da raça</CREATERACESPECIFIC>
+  <REMOVE_ADDONS>Remover adicionais</REMOVE_ADDONS>
+  <TARGETGROUND>Área no chão</TARGETGROUND>
+
+  <!-- Atalhos e dicas adicionais -->
+  <ADDONS_INFO>Adicionais</ADDONS_INFO>
+  <ADDONS_INFO2>Adicionais do personagem</ADDONS_INFO2>
+  <DELETE_CUSTOMS>Excluir personagens personalizados</DELETE_CUSTOMS>
+  <DELETE_PAWN>Excluir personagem</DELETE_PAWN>
+  <DELETE_SLOTS>Excluir espaços</DELETE_SLOTS>
+  <DESC_CASCET>Descrição da cápsula</DESC_CASCET>
+  <DESC_GRAVE>Descrição da tumba</DESC_GRAVE>
+  <GENERATE_PAWN>Gerar personagem</GENERATE_PAWN>
+  <LOAD_DESC>Carregar personagem</LOAD_DESC>
+  <SAVE2>Salvar</SAVE2>
+  <SAVETOSLOT>Salvar no espaço</SAVETOSLOT>
+  <SELECTED>Selecionado</SELECTED>
+  <SHOWBODYSIZEGENES>Mostrar genes de tamanho corporal</SHOWBODYSIZEGENES>
+  <SHOWBUTTONINSTARTING>Mostrar botão na tela inicial</SHOWBUTTONINSTARTING>
+  <SHOWEQUIP>Mostrar equipamento</SHOWEQUIP>
+  <SHOWICONINSTARTING>Mostrar ícone na tela inicial</SHOWICONINSTARTING>
+  <SHOWPAWNLIST>Mostrar lista de personagens</SHOWPAWNLIST>
+  <SHOW_HIDDEN>Mostrar ocultos</SHOW_HIDDEN>
+  <SHOW_IMPLICITE>Mostrar implícitos</SHOW_IMPLICITE>
+  <NOCLOTHES>Sem roupas</NOCLOTHES>
+  <NOHATS>Sem chapéus</NOHATS>
+  <NO_BLOCKING_SKILLS>Não bloquear habilidades</NO_BLOCKING_SKILLS>
+  <TARGET_LOCATION>Local de destino</TARGET_LOCATION>
+  <TIP_ADD_APPAREL>Adicionar vestimenta</TIP_ADD_APPAREL>
+  <TIP_ADD_CUSTOMPAWN>Adicionar personagem personalizado</TIP_ADD_CUSTOMPAWN>
+  <TIP_ADD_EQUIP>Adicionar equipamento</TIP_ADD_EQUIP>
+  <TIP_ADD_ITEM>Adicionar item</TIP_ADD_ITEM>
+  <TIP_ADD_PAWN>Adicionar personagem</TIP_ADD_PAWN>
+  <TIP_BUILDINGCOSTS>Custos de construção</TIP_BUILDINGCOSTS>
+  <TIP_DLG_RANDOM_COLOR>Randomizar cor</TIP_DLG_RANDOM_COLOR>
+  <TIP_DLG_RANDOMIZE_HAIRANDCOLOR>Randomizar cabelo e cor</TIP_DLG_RANDOMIZE_HAIRANDCOLOR>
+  <TIP_CHANGE_NAME>Alterar nome</TIP_CHANGE_NAME>
+  <TIP_CHANGE_NAME_ALL>Alterar todos os nomes</TIP_CHANGE_NAME_ALL>
+  <TIP_CLONE>Clonar personagem</TIP_CLONE>
+  <TIP_DELETE_PAWN>Excluir personagem</TIP_DELETE_PAWN>
+  <TIP_DESTROYDROP>Destruir ou soltar</TIP_DESTROYDROP>
+  <TIP_HEAL>Curar completamente</TIP_HEAL>
+  <TIP_HURT>Causar ferimento</TIP_HURT>
+  <TIP_LOAD_PAWN_FROM_SLOT>Carregar personagem do espaço</TIP_LOAD_PAWN_FROM_SLOT>
+  <TIP_QUICKHEAL>Curar rapidamente</TIP_QUICKHEAL>
+  <TIP_RANDOMIZE_BIO>Randomizar dados biográficos</TIP_RANDOMIZE_BIO>
+  <TIP_RANDOMIZE_BODYPARTS>Randomizar partes do corpo</TIP_RANDOMIZE_BODYPARTS>
+  <TIP_RANDOMIZE_EQUIP>Randomizar equipamento</TIP_RANDOMIZE_EQUIP>
+  <TIP_RANDOMIZE_PAWN>Randomizar personagem</TIP_RANDOMIZE_PAWN>
+  <TIP_RANDOMIZE_PAWNKEEPRACE>Randomizar personagem mantendo a raça</TIP_RANDOMIZE_PAWNKEEPRACE>
+  <TIP_RANDOM_APPAREL>Randomizar vestimenta</TIP_RANDOM_APPAREL>
+  <TIP_RANDOM_BEARD>Randomizar barba</TIP_RANDOM_BEARD>
+  <TIP_RANDOM_BODY>Randomizar corpo</TIP_RANDOM_BODY>
+  <TIP_RANDOM_BODYTATTOO>Randomizar tatuagem corporal</TIP_RANDOM_BODYTATTOO>
+  <TIP_RANDOM_FACETATTOO>Randomizar tatuagem facial</TIP_RANDOM_FACETATTOO>
+  <TIP_RANDOM_HAIR>Randomizar cabelo</TIP_RANDOM_HAIR>
+  <TIP_RANDOM_HAIRCOLOR>Randomizar cor do cabelo</TIP_RANDOM_HAIRCOLOR>
+  <TIP_RANDOM_HEAD>Randomizar cabeça</TIP_RANDOM_HEAD>
+  <TIP_RANDOM_SKINCOLOR>Randomizar cor da pele</TIP_RANDOM_SKINCOLOR>
+  <TIP_REDRESS>Trocar roupas</TIP_REDRESS>
+  <TIP_REEQUIP>Equipar novamente</TIP_REEQUIP>
+  <TIP_REINVENT>Restaurar inventário</TIP_REINVENT>
+  <TIP_REMOVE_PAWN>Remover personagem</TIP_REMOVE_PAWN>
+  <TIP_SAVE_PAWN_TO_SLOT>Salvar personagem no espaço</TIP_SAVE_PAWN_TO_SLOT>
+  <TIP_TELEPORT>Teletransportar personagem</TIP_TELEPORT>
+  <TIP_TODEFAULTS>Restaurar valores padrão</TIP_TODEFAULTS>
+  <TIP_TOGGLECATEGORIES>Alternar categorias</TIP_TOGGLECATEGORIES>
+  <TIP_UNDRESS>Remover roupas</TIP_UNDRESS>
+  <TOOLTIP_REMOVE_ADDONS>Remover adicionais</TOOLTIP_REMOVE_ADDONS>
 
   <!-- Mensagens e confirmações -->
   <ATTENTION>Atenção</ATTENTION>

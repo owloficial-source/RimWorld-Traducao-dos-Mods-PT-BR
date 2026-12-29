@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <VVE_Badger.label>Badger</VVE_Badger.label>
+  <VVE_Badger.description>Veículo blindado sobre esteiras projetado para transportar batedores e infantaria enquanto fornece fogo de cobertura. Possui blindagem lateral reforçada, capacidade de lançar fumaça cegante e uma poderosa metralhadora automatizada contra infantaria. É vulnerável a ataques traseiros, e o curto alcance da torreta o torna inferior aos tanques dedicados.
+
+Esta IFV foi projetada para desembarcar rapidamente a infantaria no local desejado e fornecer fogo de cobertura leve. Seus projéteis não perfuram blindagem, por isso é fraca contra tanques inimigos.
+
+&lt;color=#bb8f04&gt;Tripulação:&lt;/color&gt; Motorista x1, Artilheiro x1, Passageiro x4
+&lt;color=#bb8f04&gt;Tipo de combustível:&lt;/color&gt; Combustível químico</VVE_Badger.description>
+  <VVE_BigRig.label>Big Rig</VVE_BigRig.label>
+  <VVE_BigRig.description>Um transportador de carga dedicado, o Big Rig representa o transporte de grandes volumes. Funciona melhor em estradas planas, mas possui um motor potente suficiente para enfrentar terrenos difíceis.
+
+Um transportador de carga rápido e que consome muito combustível, com aceleração ruim, mas pouca coisa consegue desacelerá-lo após atingir velocidade.
+
+&lt;color=#bb8f04&gt;Tripulação:&lt;/color&gt; Motorista x1, Passageiro x1
+&lt;color=#bb8f04&gt;Tipo de combustível:&lt;/color&gt; Combustível químico</VVE_BigRig.description>
+  <VVE_Burya.label>Burya</VVE_Burya.label>
+  <VVE_Burya.description>Uma plataforma dedicada de lançamento múltiplo de foguetes e arma de cerco de longo alcance operada por uma tripulação de dois homens para recarga mais rápida. Pode disparar salvas contínuas e cobrir grandes áreas com explosões anti-infantaria.
+
+De movimento lento e vulnerável ao fogo inimigo, a Burya precisa se posicionar antes de disparar, podendo ficar presa em território inimigo.
+
+&lt;color=#bb8f04&gt;Tripulação:&lt;/color&gt; Motorista x1, Artilheiro x2
+&lt;color=#bb8f04&gt;Tipo de combustível:&lt;/color&gt; Combustível químico</VVE_Burya.description>
+  <VVE_Cherokee.label>cherokee</VVE_Cherokee.label>
+  <VVE_Cherokee.description>Uma aeronave pesada de transporte, o Cherokee é uma enorme máquina de engenharia aeronáutica. Muito lento devido ao porte, igualmente sedento e com capacidade de carga massiva. Planeje adequadamente.
+
+Helicóptero de transporte dedicado com porão de carga modificado, requer dois pilotos e reabastecimento frequente. Porém, no seu nível tecnológico, nada se aproxima de sua capacidade de transporte.
+
+&lt;color=#bb8f04&gt;Tripulação:&lt;/color&gt; Piloto x2
+&lt;color=#bb8f04&gt;Tipo de combustível:&lt;/color&gt; Combustível químico</VVE_Cherokee.description>
+  <VVE_Goliath.label>Goliath</VVE_Goliath.label>
+  <VVE_Goliath.description>Mais uma mini-base móvel do que uma cápsula de implantação, o Goliath é uma solução cara e poderosa contra qualquer posição inimiga imóvel. Equipado com quatro torres militares e uma torreta de foguetes de longo alcance, pode disparar em todas as direções. Quase impenetrável, serve como base portátil e mantém a tropa protegida.
+
+É extremamente pesado, e a decolagem exige propulsores descartáveis que separam após atingir trajetória e velocidade. Para decolar novamente, os propulsores precisam ser reconstruídos.
+
+Por ser uma aeronave, torna-se muito evidente quando está em movimento.</VVE_Goliath.description>
+  <VVE_Hermano.label>Hermano</VVE_Hermano.label>
+  <VVE_Hermano.description>Veículo frigorífico dedicado, o Hermano é um bom transportador de carga especializado em produtos perecíveis. Tem bom desempenho em viagens longas por estrada, mas é péssimo fora de estrada ou em condições de inverno.
+
+Embora existam transportadores melhores até em níveis inferiores, este caminhão mantém cargas congeladas e evita deterioração. O maquinário adicional reduz seu desempenho, por isso deve evitar zonas de conflito.
+
+&lt;color=#bb8f04&gt;Tripulação:&lt;/color&gt; Motorista x1, Passageiro x1
+&lt;color=#bb8f04&gt;Tipo de combustível:&lt;/color&gt; Combustível químico</VVE_Hermano.description>
+  <VVE_Lightning.label>Lightning</VVE_Lightning.label>
+  <VVE_Lightning.description>Transportador rápido de uso geral, o Lightning é excelente para transportar uma quantidade considerável de carga em pouco tempo. É muito rápido em estradas planas e enfrenta dificuldades em morros, neve e terrenos de inverno.
+
+Por ser projetado para velocidade, exige planejamento de rotas em estradas e combustível extra, que ocupa grande parte da carga adicional. Possui consumo terrível devido ao desempenho, portanto planeje adequadamente.
+
+&lt;color=#bb8f04&gt;Tripulação:&lt;/color&gt; Motorista x1, Passageiro x1
+&lt;color=#bb8f04&gt;Tipo de combustível:&lt;/color&gt; Combustível químico</VVE_Lightning.description>
+  <VVE_Louie.label>louie</VVE_Louie.label>
+  <VVE_Louie.description>Aeronave blindada de transporte, o Louie é um meio de transporte robusto e ágil. Não precisa de pista de pouso e não se despedaça ao primeiro sinal de fogo.
+
+Helicóptero versátil com excelente capacidade de carga e passageiros. Possui alguma blindagem para uma aeronave, permitindo implantação e extração em zonas hostis.
+
+&lt;color=#bb8f04&gt;Tripulação:&lt;/color&gt; Piloto x1, Passageiro x5
+&lt;color=#bb8f04&gt;Tipo de combustível:&lt;/color&gt; Combustível químico</VVE_Louie.description>
+  <VVE_Marshal.label>Marshal</VVE_Marshal.label>
+  <VVE_Marshal.description>Tanque de batalha principal, o Marshal é um veículo de combate avançado que atua bem em qualquer confronto. Tem desempenho melhor em terrenos desfavoráveis e blindagem em todos os lados, com a parte traseira próxima ao motor menos protegida.
+
+As melhorias de blindagem são mínimas em relação aos tanques anteriores; em troca, possui um canhão principal mais potente e uma arma secundária. Pode disparar em movimento e exige um motorista e dois artilheiros, um para cada sistema.
+
+&lt;color=#bb8f04&gt;Tripulação:&lt;/color&gt; Motorista x1, Artilheiro x1, Metralhador x1
+&lt;color=#bb8f04&gt;Tipo de combustível:&lt;/color&gt; Combustível químico</VVE_Marshal.description>
+  <VVE_Nomad.label>Nomad</VVE_Nomad.label>
+  <VVE_Nomad.description>Veículo blindado versátil, o Nomad apresenta excelente desempenho em todas as categorias, com grande capacidade de carga e passageiros. Atua bem em praticamente qualquer terreno, com pequenos problemas no frio.
+
+É um veículo de nível 3 relativamente versátil e funciona como um transporte blindado leve. Apesar de excelente fora de estrada e em diversas situações, outros veículos são melhores em estradas ou tarefas especializadas.
+
+&lt;color=#bb8f04&gt;Tripulação:&lt;/color&gt; Motorista x1, Passageiro x3
+&lt;color=#bb8f04&gt;Tipo de combustível:&lt;/color&gt; Combustível químico</VVE_Nomad.description>
+  <VVE_Paladin.label>Paladin</VVE_Paladin.label>
+  <VVE_Paladin.description>Transportador blindado de pessoal de uso geral, o Paladin é rápido e resistente. Possui compartimentos decentes, blindagem reforçada, capacidade todo-terreno e uma torreta de granadas de fumaça. Não usa esteiras e possui blindagem traseira mais fina.
+
+Em comparação às gerações anteriores, este VBTP foi projetado para desembarcar rapidamente a infantaria e retirar-se com rapidez. Pode servir como cobertura temporária, mas idealmente deve entregar a carga e trazê-la de volta em segurança.
+
+&lt;color=#bb8f04&gt;Tripulação:&lt;/color&gt; Motorista x1, Artilheiro x1, Passageiro x6
+&lt;color=#bb8f04&gt;Tipo de combustível:&lt;/color&gt; Combustível químico</VVE_Paladin.description>
+  <VVE_Springbok.label>Springbok</VVE_Springbok.label>
+  <VVE_Springbok.description>Veículo versátil, o Springbok desempenha bem todas as funções, com boa capacidade de carga e passageiros. Sua construção antiga e robusta e o motor barulhento reduzem eficiência de combustível e visibilidade. Funciona melhor em estradas planas e sofre em morros, neve ou inverno.
+
+Embora tenha desempenho ligeiramente inferior aos veículos de nível 2, é elegante de dirigir e melhora o humor de todos os passageiros.
+
+&lt;color=#bb8f04&gt;Tripulação:&lt;/color&gt; Motorista x1, Passageiro x3
+&lt;color=#bb8f04&gt;Tipo de combustível:&lt;/color&gt; Combustível químico</VVE_Springbok.description>
+  <VVE_Udar.label>Udar</VVE_Udar.label>
+  <VVE_Udar.description>Unidade dedicada de artilharia, o Udar é uma arma de cerco de longo alcance operada por dois homens para recarga mais rápida. Seus pequenos reservatórios são o principal limite, embora possa atravessar qualquer terreno sem problemas.
+
+É prioridade inimiga e vulnerável em combate próximo, sobretudo pela blindagem traseira fina. Quando bem protegido, pode lançar rapidamente salva de projéteis e sair da área de perigo.
+
+&lt;color=#bb8f04&gt;Tripulação:&lt;/color&gt; Motorista x1, Artilheiro x2
+&lt;color=#bb8f04&gt;Tipo de combustível:&lt;/color&gt; Combustível químico</VVE_Udar.description>
+</LanguageData>

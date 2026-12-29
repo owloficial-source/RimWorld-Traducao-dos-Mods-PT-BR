@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BunkerSpot.label>Ponto de abrigo</BunkerSpot.label>
+  <BunkerSpot.description>Designa um local seguro para onde os colonos podem fugir ao encontrar uma ameaça. Colonos configurados para fugir do perigo correrão para o ponto de abrigo mais próximo.</BunkerSpot.description>
+  <AnimalBunkerSpot.label>Ponto de abrigo para animais</AnimalBunkerSpot.label>
+  <AnimalBunkerSpot.description>Designa um local seguro para onde os animais podem fugir ao encontrar uma ameaça. Animais configurados para fugir do perigo correrão para o ponto de abrigo mais próximo.</AnimalBunkerSpot.description>
+</LanguageData>

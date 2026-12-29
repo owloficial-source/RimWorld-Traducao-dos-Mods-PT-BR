@@ -1,5 +1,14 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <LanguageData>
+	<VVE_GarageDoor.label>porta de garagem (1x4)</VVE_GarageDoor.label>
+	<VVE_GarageDoor.description>Divide cômodos. A operação manual permite que as pessoas a abram, possibilitando a passagem de veículos.</VVE_GarageDoor.description>
+	<VVE_GarageDoorLarge.label>porta de garagem (1x5)</VVE_GarageDoorLarge.label>
+	<VVE_GarageDoorLarge.description>Divide cômodos. A operação manual permite que as pessoas a abram, possibilitando a passagem de veículos.</VVE_GarageDoorLarge.description>
+	<VVE_GarageAutoDoor.label>porta automática de garagem (1x4)</VVE_GarageAutoDoor.label>
+	<VVE_GarageAutoDoor.description>Divide cômodos. A operação elétrica permite que a porta se abra sem interação manual, possibilitando a passagem de veículos.</VVE_GarageAutoDoor.description>
+	<VVE_GarageAutoDoorLarge.label>porta automática de garagem (1x5)</VVE_GarageAutoDoorLarge.label>
+	<VVE_GarageAutoDoorLarge.description>Divide cômodos. A operação elétrica permite que a porta se abra sem interação manual, possibilitando a passagem de veículos.</VVE_GarageAutoDoorLarge.description>
+
 	<VVE_GarageCabinet.label>armário de garagem</VVE_GarageCabinet.label>
 	<VVE_GarageCabinet.description>Um armário prático que contém diversas ferramentas extras de tamanhos e funções variados. Aumenta a velocidade de trabalho quando colocado perto de uma bancada de garagem. Cada bancada pode usar até dois armários.</VVE_GarageCabinet.description>
 	<VVE_RefuelingPump.label>bomba de reabastecimento</VVE_RefuelingPump.label>

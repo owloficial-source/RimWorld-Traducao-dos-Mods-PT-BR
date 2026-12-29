@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Bangbus -->
+  <VVE_BangBus_UpgradeTree.nodes.OffRoadTires.label>Pneus Todo Terreno</VVE_BangBus_UpgradeTree.nodes.OffRoadTires.label>
+  <VVE_BangBus_UpgradeTree.nodes.OffRoadTires.description>Substitua os pneus por pneus de sulcos profundos, que oferecem mais tração e permitem que o veículo fique significativamente mais rápido fora das estradas.</VVE_BangBus_UpgradeTree.nodes.OffRoadTires.description>
+  <VVE_BangBus_UpgradeTree.nodes.ExpandedCargoSpace.label>Espaço de Carga Expandido</VVE_BangBus_UpgradeTree.nodes.ExpandedCargoSpace.label>
+  <VVE_BangBus_UpgradeTree.nodes.ExpandedCargoSpace.description>Aumente a quantidade de carga que este veículo pode transportar.</VVE_BangBus_UpgradeTree.nodes.ExpandedCargoSpace.description>
+  <VVE_BangBus_UpgradeTree.nodes.ReinforcedArmor.label>Blindagem Reforçada</VVE_BangBus_UpgradeTree.nodes.ReinforcedArmor.label>
+  <VVE_BangBus_UpgradeTree.nodes.ReinforcedArmor.description>Solde uma camada de aço reforçado ao veículo, aumentando o valor da blindagem ao custo de aumentar sua massa e reduzir a aceleração.</VVE_BangBus_UpgradeTree.nodes.ReinforcedArmor.description>
+  <VVE_BangBus_UpgradeTree.nodes.ImprovedExhaust.label>Escapamento Melhorado</VVE_BangBus_UpgradeTree.nodes.ImprovedExhaust.label>
+  <VVE_BangBus_UpgradeTree.nodes.ImprovedExhaust.description>Transforme o sistema de escapamento do veículo em um sistema mais eficiente, reduzindo sua visibilidade e aumentando a eficiência de combustível.</VVE_BangBus_UpgradeTree.nodes.ImprovedExhaust.description>
+  <VVE_BangBus_UpgradeTree.nodes.ExtendedEngine.label>Motor Avançado</VVE_BangBus_UpgradeTree.nodes.ExtendedEngine.label>
+  <VVE_BangBus_UpgradeTree.nodes.ExtendedEngine.description>Melhore o motor para aumentar significativamente a taxa de aceleração do veículo.</VVE_BangBus_UpgradeTree.nodes.ExtendedEngine.description>
+
+  <!-- Bunsen -->
+  <VVE_Bunsen_UpgradeTree.nodes.EngineCover.label>Cobertura do Motor</VVE_Bunsen_UpgradeTree.nodes.EngineCover.label>
+  <VVE_Bunsen_UpgradeTree.nodes.EngineCover.description>Cubra o motor com blindagem estendida, protegendo-o contra tiros.</VVE_Bunsen_UpgradeTree.nodes.EngineCover.description>
+  <VVE_Bunsen_UpgradeTree.nodes.ReinforcedArmor.label>Blindagem Reforçada</VVE_Bunsen_UpgradeTree.nodes.ReinforcedArmor.label>
+  <VVE_Bunsen_UpgradeTree.nodes.ReinforcedArmor.description>Solde uma camada de aço reforçado ao veículo, aumentando o valor da blindagem ao custo de aumentar sua massa e reduzir a aceleração.</VVE_Bunsen_UpgradeTree.nodes.ReinforcedArmor.description>
+  <VVE_Bunsen_UpgradeTree.nodes.ArmoredTreads.label>Esteiras Blindadas</VVE_Bunsen_UpgradeTree.nodes.ArmoredTreads.label>
+  <VVE_Bunsen_UpgradeTree.nodes.ArmoredTreads.description>Melhore a blindagem das esteiras cobrindo-as com placas grossas de aço.</VVE_Bunsen_UpgradeTree.nodes.ArmoredTreads.description>
+  <VVE_Bunsen_UpgradeTree.nodes.LongBarrel.label>Cano Longo</VVE_Bunsen_UpgradeTree.nodes.LongBarrel.label>
+  <VVE_Bunsen_UpgradeTree.nodes.LongBarrel.description>Aumente o comprimento do cano do tanque, permitindo disparos mais precisos a uma distância significativamente maior, mas reduzindo a velocidade de giro da torre.</VVE_Bunsen_UpgradeTree.nodes.LongBarrel.description>
+  <VVE_Bunsen_UpgradeTree.nodes.LauncherBarrel.label>Cano Lançador</VVE_Bunsen_UpgradeTree.nodes.LauncherBarrel.label>
+  <VVE_Bunsen_UpgradeTree.nodes.LauncherBarrel.description>Altere o sistema de injeção de combustível e instale um estreitamento no cano para permitir que o tanque dispare projéteis explosivos de chama a longa distância, em vez de um jato contínuo de fogo.</VVE_Bunsen_UpgradeTree.nodes.LauncherBarrel.description>
+  <VVE_Bunsen_UpgradeTree.nodes.ShortBarrel.label>Cano Curto</VVE_Bunsen_UpgradeTree.nodes.ShortBarrel.label>
+  <VVE_Bunsen_UpgradeTree.nodes.ShortBarrel.description>Reduza o comprimento do cano do tanque, permitindo disparos mais rápidos ao custo de precisão e alcance. O menor peso da torre permite que ela gire mais rápido.</VVE_Bunsen_UpgradeTree.nodes.ShortBarrel.description>
+
+  <!-- Highwayman -->
+  <VVE_Highwayman_UpgradeTree.nodes.EngineCover.label>Cobertura do Motor</VVE_Highwayman_UpgradeTree.nodes.EngineCover.label>
+  <VVE_Highwayman_UpgradeTree.nodes.EngineCover.description>Cubra o motor com blindagem estendida, protegendo-o contra tiros.</VVE_Highwayman_UpgradeTree.nodes.EngineCover.description>
+  <VVE_Highwayman_UpgradeTree.nodes.ReinforcedBumper.label>Para-choque Reforçado</VVE_Highwayman_UpgradeTree.nodes.ReinforcedBumper.label>
+  <VVE_Highwayman_UpgradeTree.nodes.ReinforcedBumper.description>Reforce o para-choque dianteiro para permitir que o veículo cause mais dano durante colisões.</VVE_Highwayman_UpgradeTree.nodes.ReinforcedBumper.description>
+  <VVE_Highwayman_UpgradeTree.nodes.LargerCabin.label>Cabine Maior</VVE_Highwayman_UpgradeTree.nodes.LargerCabin.label>
+  <VVE_Highwayman_UpgradeTree.nodes.LargerCabin.description>Amplie a cabine para adicionar espaço para mais um passageiro.</VVE_Highwayman_UpgradeTree.nodes.LargerCabin.description>
+  <VVE_Highwayman_UpgradeTree.nodes.OffRoadTires.label>Pneus Todo Terreno</VVE_Highwayman_UpgradeTree.nodes.OffRoadTires.label>
+  <VVE_Highwayman_UpgradeTree.nodes.OffRoadTires.description>Substitua os pneus por pneus de sulcos profundos, que oferecem mais tração e permitem que o veículo fique significativamente mais rápido fora das estradas.</VVE_Highwayman_UpgradeTree.nodes.OffRoadTires.description>
+  <VVE_Highwayman_UpgradeTree.nodes.ImprovedTurret.label>Torre Melhorada</VVE_Highwayman_UpgradeTree.nodes.ImprovedTurret.label>
+  <VVE_Highwayman_UpgradeTree.nodes.ImprovedTurret.description>Melhore a torre com mecanismos de disparo e alimentação de munição mais eficientes, permitindo disparar mais rapidamente e com maior precisão. Além disso, instale recipientes de fumaça na torre para permitir que o veículo lance uma cortina de fumaça.</VVE_Highwayman_UpgradeTree.nodes.ImprovedTurret.description>
+
+  <!-- Mule -->
+  <VVE_Mule_UpgradeTree.nodes.BigChemtanks.label>Grandes Tanques de Quimicombustível</VVE_Mule_UpgradeTree.nodes.BigChemtanks.label>
+  <VVE_Mule_UpgradeTree.nodes.BigChemtanks.description>Acople dois grandes recipientes de quimicombustível na parte inferior do veículo para permitir viagens maiores sem o risco de ficar sem combustível.</VVE_Mule_UpgradeTree.nodes.BigChemtanks.description>
+  <VVE_Mule_UpgradeTree.nodes.ExpandedCargoSpace.label>Espaço de Carga Expandido</VVE_Mule_UpgradeTree.nodes.ExpandedCargoSpace.label>
+  <VVE_Mule_UpgradeTree.nodes.ExpandedCargoSpace.description>Aumente a quantidade de carga que este veículo pode transportar e adicione dois lugares adicionais para passageiros.</VVE_Mule_UpgradeTree.nodes.ExpandedCargoSpace.description>
+  <VVE_Mule_UpgradeTree.nodes.ReinforcedArmor.label>Blindagem Reforçada</VVE_Mule_UpgradeTree.nodes.ReinforcedArmor.label>
+  <VVE_Mule_UpgradeTree.nodes.ReinforcedArmor.description>Solde uma camada de aço reforçado ao veículo, aumentando o valor da blindagem ao custo de aumentar sua massa e reduzir a aceleração.</VVE_Mule_UpgradeTree.nodes.ReinforcedArmor.description>
+  <VVE_Mule_UpgradeTree.nodes.OffroadTires.label>Pneus Todo Terreno</VVE_Mule_UpgradeTree.nodes.OffroadTires.label>
+  <VVE_Mule_UpgradeTree.nodes.OffroadTires.description>Substitua os pneus por pneus de sulcos profundos, que oferecem mais tração e permitem que o veículo fique significativamente mais rápido fora das estradas.</VVE_Mule_UpgradeTree.nodes.OffroadTires.description>
+  <VVE_Mule_UpgradeTree.nodes.ExteriorEngine.label>Motor Exposto</VVE_Mule_UpgradeTree.nodes.ExteriorEngine.label>
+  <VVE_Mule_UpgradeTree.nodes.ExteriorEngine.description>Eleve o motor para melhorar sua eficiência, ao custo de deixá-lo exposto a danos.</VVE_Mule_UpgradeTree.nodes.ExteriorEngine.description>
+
+  <!-- Prowler -->
+  <VVE_Prowler_UpgradeTree.nodes.ReinforcedArmor.label>Blindagem Reforçada</VVE_Prowler_UpgradeTree.nodes.ReinforcedArmor.label>
+  <VVE_Prowler_UpgradeTree.nodes.ReinforcedArmor.description>Solde uma camada de aço reforçado ao veículo, aumentando o valor da blindagem ao custo de aumentar sua massa e reduzir a aceleração.</VVE_Prowler_UpgradeTree.nodes.ReinforcedArmor.description>
+  <VVE_Prowler_UpgradeTree.nodes.OffRoadTires.label>Pneus Todo Terreno</VVE_Prowler_UpgradeTree.nodes.OffRoadTires.label>
+  <VVE_Prowler_UpgradeTree.nodes.OffRoadTires.description>Substitua os pneus por pneus de sulcos profundos, que oferecem mais tração e permitem que o veículo fique significativamente mais rápido fora das estradas.</VVE_Prowler_UpgradeTree.nodes.OffRoadTires.description>
+  <VVE_Prowler_UpgradeTree.nodes.ChainedTires.label>Pneus com Correntes</VVE_Prowler_UpgradeTree.nodes.ChainedTires.label>
+  <VVE_Prowler_UpgradeTree.nodes.ChainedTires.description>Instale correntes grossas de aço ao redor dos pneus, impedindo que escorreguem em superfícies geladas e aumentando muito a velocidade de viagem no inverno. A tração adicional aumenta ligeiramente a aceleração.</VVE_Prowler_UpgradeTree.nodes.ChainedTires.description>
+  <VVE_Prowler_UpgradeTree.nodes.Spoiler.label>Aerofólio</VVE_Prowler_UpgradeTree.nodes.Spoiler.label>
+  <VVE_Prowler_UpgradeTree.nodes.Spoiler.description>Instale um aerofólio para aumentar ligeiramente a velocidade máxima do veículo.</VVE_Prowler_UpgradeTree.nodes.Spoiler.description>
+  <VVE_Prowler_UpgradeTree.nodes.MiniTurret.label>Minitorre</VVE_Prowler_UpgradeTree.nodes.MiniTurret.label>
+  <VVE_Prowler_UpgradeTree.nodes.MiniTurret.description>Instale uma minitorre autônoma na frente do veículo. Requer aço para recondicionar o cano.</VVE_Prowler_UpgradeTree.nodes.MiniTurret.description>
+
+  <!-- Roadkill -->
+  <VVE_Roadkill_UpgradeTree.nodes.EngineCover.label>Cobertura do Motor</VVE_Roadkill_UpgradeTree.nodes.EngineCover.label>
+  <VVE_Roadkill_UpgradeTree.nodes.EngineCover.description>Cubra o motor com blindagem estendida, protegendo-o contra tiros.</VVE_Roadkill_UpgradeTree.nodes.EngineCover.description>
+  <VVE_Roadkill_UpgradeTree.nodes.ReinforcedArmor.label>Blindagem Reforçada</VVE_Roadkill_UpgradeTree.nodes.ReinforcedArmor.label>
+  <VVE_Roadkill_UpgradeTree.nodes.ReinforcedArmor.description>Solde uma camada de aço reforçado ao veículo, aumentando o valor da blindagem ao custo de aumentar sua massa e reduzir a aceleração.</VVE_Roadkill_UpgradeTree.nodes.ReinforcedArmor.description>
+  <VVE_Roadkill_UpgradeTree.nodes.GunnerSeat.label>Banco do Artilheiro</VVE_Roadkill_UpgradeTree.nodes.GunnerSeat.label>
+  <VVE_Roadkill_UpgradeTree.nodes.GunnerSeat.description>Amplie a cabine adicionando espaço para um artilheiro adicional, junto com todos os equipamentos necessários.</VVE_Roadkill_UpgradeTree.nodes.GunnerSeat.description>
+  <VVE_Roadkill_UpgradeTree.nodes.ArmoredTreads.label>Esteiras Blindadas</VVE_Roadkill_UpgradeTree.nodes.ArmoredTreads.label>
+  <VVE_Roadkill_UpgradeTree.nodes.ArmoredTreads.description>Melhore a blindagem das esteiras cobrindo-as com placas grossas de aço.</VVE_Roadkill_UpgradeTree.nodes.ArmoredTreads.description>
+  <VVE_Roadkill_UpgradeTree.nodes.LongBarrel.label>Cano Longo</VVE_Roadkill_UpgradeTree.nodes.LongBarrel.label>
+  <VVE_Roadkill_UpgradeTree.nodes.LongBarrel.description>Aumente o comprimento do cano do tanque, permitindo disparos mais precisos a uma distância significativamente maior, mas reduzindo a velocidade de giro da torre.</VVE_Roadkill_UpgradeTree.nodes.LongBarrel.description>
+  <VVE_Roadkill_UpgradeTree.nodes.ShortBarrel.label>Cano Curto</VVE_Roadkill_UpgradeTree.nodes.ShortBarrel.label>
+  <VVE_Roadkill_UpgradeTree.nodes.ShortBarrel.description>Reduza o comprimento do cano do tanque, permitindo disparos mais rápidos ao custo de precisão e alcance. O menor peso da torre permite que ela gire mais rápido.</VVE_Roadkill_UpgradeTree.nodes.ShortBarrel.description>
+
+  <!-- Traveller -->
+  <VVE_Traveller_UpgradeTree.nodes.ReinforcedBumper.label>Para-choque Reforçado</VVE_Traveller_UpgradeTree.nodes.ReinforcedBumper.label>
+  <VVE_Traveller_UpgradeTree.nodes.ReinforcedBumper.description>Reforce o para-choque dianteiro para permitir que o veículo cause mais dano durante colisões.</VVE_Traveller_UpgradeTree.nodes.ReinforcedBumper.description>
+  <VVE_Traveller_UpgradeTree.nodes.CargoRack.label>Grade de Carga</VVE_Traveller_UpgradeTree.nodes.CargoRack.label>
+  <VVE_Traveller_UpgradeTree.nodes.CargoRack.description>Instale uma grade de aço leve no teto do veículo para aumentar a capacidade de carga.</VVE_Traveller_UpgradeTree.nodes.CargoRack.description>
+  <VVE_Traveller_UpgradeTree.nodes.ReinforcedArmor.label>Blindagem Reforçada</VVE_Traveller_UpgradeTree.nodes.ReinforcedArmor.label>
+  <VVE_Traveller_UpgradeTree.nodes.ReinforcedArmor.description>Solde uma camada de aço reforçado ao veículo, aumentando o valor da blindagem ao custo de aumentar sua massa e reduzir a aceleração.</VVE_Traveller_UpgradeTree.nodes.ReinforcedArmor.description>
+  <VVE_Traveller_UpgradeTree.nodes.OffRoadTires.label>Pneus Todo Terreno</VVE_Traveller_UpgradeTree.nodes.OffRoadTires.label>
+  <VVE_Traveller_UpgradeTree.nodes.OffRoadTires.description>Substitua os pneus por pneus de sulcos profundos, que oferecem mais tração e permitem que o veículo fique significativamente mais rápido fora das estradas.</VVE_Traveller_UpgradeTree.nodes.OffRoadTires.description>
+  <VVE_Traveller_UpgradeTree.nodes.Spoiler.label>Aerofólio</VVE_Traveller_UpgradeTree.nodes.Spoiler.label>
+  <VVE_Traveller_UpgradeTree.nodes.Spoiler.description>Instale um aerofólio para aumentar ligeiramente a velocidade máxima do veículo.</VVE_Traveller_UpgradeTree.nodes.Spoiler.description>
+  <VVE_Traveller_UpgradeTree.nodes.SupercarEngine.label>Motor Superesportivo</VVE_Traveller_UpgradeTree.nodes.SupercarEngine.label>
+  <VVE_Traveller_UpgradeTree.nodes.SupercarEngine.description>Instale um motor superesportivo, aumentando muito a velocidade de movimento e a aceleração do veículo ao custo da eficiência de combustível.</VVE_Traveller_UpgradeTree.nodes.SupercarEngine.description>
+
+  <!-- Melhorias básicas comuns -->
+  <VVE_BangBus_UpgradeTree.nodes.CargoCapacity.label>Capacidade de Carga</VVE_BangBus_UpgradeTree.nodes.CargoCapacity.label>
+  <VVE_BangBus_UpgradeTree.nodes.CargoCapacity.description>Melhore ligeiramente a capacidade de carga do veículo.</VVE_BangBus_UpgradeTree.nodes.CargoCapacity.description>
+  <VVE_BangBus_UpgradeTree.nodes.Armor.label>Blindagem</VVE_BangBus_UpgradeTree.nodes.Armor.label>
+  <VVE_BangBus_UpgradeTree.nodes.Armor.description>Reforce ligeiramente a blindagem do veículo.</VVE_BangBus_UpgradeTree.nodes.Armor.description>
+  <VVE_BangBus_UpgradeTree.nodes.Speed.label>Velocidade</VVE_BangBus_UpgradeTree.nodes.Speed.label>
+  <VVE_BangBus_UpgradeTree.nodes.Speed.description>Melhore o motor do veículo, permitindo que alcance uma velocidade máxima maior.</VVE_BangBus_UpgradeTree.nodes.Speed.description>
+  <VVE_BangBus_UpgradeTree.nodes.Acceleration.label>Aceleração</VVE_BangBus_UpgradeTree.nodes.Acceleration.label>
+  <VVE_BangBus_UpgradeTree.nodes.Acceleration.description>Melhore as capacidades de troca de marcha da transmissão para aumentar ligeiramente a aceleração do veículo.</VVE_BangBus_UpgradeTree.nodes.Acceleration.description>
+  <VVE_BangBus_UpgradeTree.nodes.FuelConsumption.label>Consumo de Combustível</VVE_BangBus_UpgradeTree.nodes.FuelConsumption.label>
+  <VVE_BangBus_UpgradeTree.nodes.FuelConsumption.description>Melhore o sistema de escapamento do veículo, aumentando ligeiramente a eficiência de combustível.</VVE_BangBus_UpgradeTree.nodes.FuelConsumption.description>
+  <VVE_BangBus_UpgradeTree.nodes.FuelCapacity.label>Capacidade de Combustível</VVE_BangBus_UpgradeTree.nodes.FuelCapacity.label>
+  <VVE_BangBus_UpgradeTree.nodes.FuelCapacity.description>Aumente ligeiramente o tamanho do tanque de quimicombustível.</VVE_BangBus_UpgradeTree.nodes.FuelCapacity.description>
+
+  <VVE_Bunsen_UpgradeTree.nodes.CargoCapacity.label>Capacidade de Carga</VVE_Bunsen_UpgradeTree.nodes.CargoCapacity.label>
+  <VVE_Bunsen_UpgradeTree.nodes.CargoCapacity.description>Melhore ligeiramente a capacidade de carga do veículo.</VVE_Bunsen_UpgradeTree.nodes.CargoCapacity.description>
+  <VVE_Bunsen_UpgradeTree.nodes.Armor.label>Blindagem</VVE_Bunsen_UpgradeTree.nodes.Armor.label>
+  <VVE_Bunsen_UpgradeTree.nodes.Armor.description>Reforce ligeiramente a blindagem do veículo.</VVE_Bunsen_UpgradeTree.nodes.Armor.description>
+  <VVE_Bunsen_UpgradeTree.nodes.Speed.label>Velocidade</VVE_Bunsen_UpgradeTree.nodes.Speed.label>
+  <VVE_Bunsen_UpgradeTree.nodes.Speed.description>Melhore o motor do veículo, permitindo que alcance uma velocidade máxima maior.</VVE_Bunsen_UpgradeTree.nodes.Speed.description>
+  <VVE_Bunsen_UpgradeTree.nodes.Acceleration.label>Aceleração</VVE_Bunsen_UpgradeTree.nodes.Acceleration.label>
+  <VVE_Bunsen_UpgradeTree.nodes.Acceleration.description>Melhore as capacidades de troca de marcha da transmissão para aumentar ligeiramente a aceleração do veículo.</VVE_Bunsen_UpgradeTree.nodes.Acceleration.description>
+  <VVE_Bunsen_UpgradeTree.nodes.FuelConsumption.label>Consumo de Combustível</VVE_Bunsen_UpgradeTree.nodes.FuelConsumption.label>
+  <VVE_Bunsen_UpgradeTree.nodes.FuelConsumption.description>Melhore o sistema de escapamento do veículo, aumentando ligeiramente a eficiência de combustível.</VVE_Bunsen_UpgradeTree.nodes.FuelConsumption.description>
+  <VVE_Bunsen_UpgradeTree.nodes.FuelCapacity.label>Capacidade de Combustível</VVE_Bunsen_UpgradeTree.nodes.FuelCapacity.label>
+  <VVE_Bunsen_UpgradeTree.nodes.FuelCapacity.description>Aumente ligeiramente o tamanho do tanque de quimicombustível.</VVE_Bunsen_UpgradeTree.nodes.FuelCapacity.description>
+
+  <VVE_Highwayman_UpgradeTree.nodes.CargoCapacity.label>Capacidade de Carga</VVE_Highwayman_UpgradeTree.nodes.CargoCapacity.label>
+  <VVE_Highwayman_UpgradeTree.nodes.CargoCapacity.description>Melhore ligeiramente a capacidade de carga do veículo.</VVE_Highwayman_UpgradeTree.nodes.CargoCapacity.description>
+  <VVE_Highwayman_UpgradeTree.nodes.Armor.label>Blindagem</VVE_Highwayman_UpgradeTree.nodes.Armor.label>
+  <VVE_Highwayman_UpgradeTree.nodes.Armor.description>Reforce ligeiramente a blindagem do veículo.</VVE_Highwayman_UpgradeTree.nodes.Armor.description>
+  <VVE_Highwayman_UpgradeTree.nodes.Speed.label>Velocidade</VVE_Highwayman_UpgradeTree.nodes.Speed.label>
+  <VVE_Highwayman_UpgradeTree.nodes.Speed.description>Melhore o motor do veículo, permitindo que alcance uma velocidade máxima maior.</VVE_Highwayman_UpgradeTree.nodes.Speed.description>
+  <VVE_Highwayman_UpgradeTree.nodes.Acceleration.label>Aceleração</VVE_Highwayman_UpgradeTree.nodes.Acceleration.label>
+  <VVE_Highwayman_UpgradeTree.nodes.Acceleration.description>Melhore as capacidades de troca de marcha da transmissão para aumentar ligeiramente a aceleração do veículo.</VVE_Highwayman_UpgradeTree.nodes.Acceleration.description>
+  <VVE_Highwayman_UpgradeTree.nodes.FuelConsumption.label>Consumo de Combustível</VVE_Highwayman_UpgradeTree.nodes.FuelConsumption.label>
+  <VVE_Highwayman_UpgradeTree.nodes.FuelConsumption.description>Melhore o sistema de escapamento do veículo, aumentando ligeiramente a eficiência de combustível.</VVE_Highwayman_UpgradeTree.nodes.FuelConsumption.description>
+  <VVE_Highwayman_UpgradeTree.nodes.FuelCapacity.label>Capacidade de Combustível</VVE_Highwayman_UpgradeTree.nodes.FuelCapacity.label>
+  <VVE_Highwayman_UpgradeTree.nodes.FuelCapacity.description>Aumente ligeiramente o tamanho do tanque de quimicombustível.</VVE_Highwayman_UpgradeTree.nodes.FuelCapacity.description>
+
+  <VVE_Mule_UpgradeTree.nodes.CargoCapacity.label>Capacidade de Carga</VVE_Mule_UpgradeTree.nodes.CargoCapacity.label>
+  <VVE_Mule_UpgradeTree.nodes.CargoCapacity.description>Melhore ligeiramente a capacidade de carga do veículo.</VVE_Mule_UpgradeTree.nodes.CargoCapacity.description>
+  <VVE_Mule_UpgradeTree.nodes.Armor.label>Blindagem</VVE_Mule_UpgradeTree.nodes.Armor.label>
+  <VVE_Mule_UpgradeTree.nodes.Armor.description>Reforce ligeiramente a blindagem do veículo.</VVE_Mule_UpgradeTree.nodes.Armor.description>
+  <VVE_Mule_UpgradeTree.nodes.Speed.label>Velocidade</VVE_Mule_UpgradeTree.nodes.Speed.label>
+  <VVE_Mule_UpgradeTree.nodes.Speed.description>Melhore o motor do veículo, permitindo que alcance uma velocidade máxima maior.</VVE_Mule_UpgradeTree.nodes.Speed.description>
+  <VVE_Mule_UpgradeTree.nodes.Acceleration.label>Aceleração</VVE_Mule_UpgradeTree.nodes.Acceleration.label>
+  <VVE_Mule_UpgradeTree.nodes.Acceleration.description>Melhore as capacidades de troca de marcha da transmissão para aumentar ligeiramente a aceleração do veículo.</VVE_Mule_UpgradeTree.nodes.Acceleration.description>
+  <VVE_Mule_UpgradeTree.nodes.FuelConsumption.label>Consumo de Combustível</VVE_Mule_UpgradeTree.nodes.FuelConsumption.label>
+  <VVE_Mule_UpgradeTree.nodes.FuelConsumption.description>Melhore o sistema de escapamento do veículo, aumentando ligeiramente a eficiência de combustível.</VVE_Mule_UpgradeTree.nodes.FuelConsumption.description>
+  <VVE_Mule_UpgradeTree.nodes.FuelCapacity.label>Capacidade de Combustível</VVE_Mule_UpgradeTree.nodes.FuelCapacity.label>
+  <VVE_Mule_UpgradeTree.nodes.FuelCapacity.description>Aumente ligeiramente o tamanho do tanque de quimicombustível.</VVE_Mule_UpgradeTree.nodes.FuelCapacity.description>
+
+  <VVE_Prowler_UpgradeTree.nodes.CargoCapacity.label>Capacidade de Carga</VVE_Prowler_UpgradeTree.nodes.CargoCapacity.label>
+  <VVE_Prowler_UpgradeTree.nodes.CargoCapacity.description>Melhore ligeiramente a capacidade de carga do veículo.</VVE_Prowler_UpgradeTree.nodes.CargoCapacity.description>
+  <VVE_Prowler_UpgradeTree.nodes.Armor.label>Blindagem</VVE_Prowler_UpgradeTree.nodes.Armor.label>
+  <VVE_Prowler_UpgradeTree.nodes.Armor.description>Reforce ligeiramente a blindagem do veículo.</VVE_Prowler_UpgradeTree.nodes.Armor.description>
+  <VVE_Prowler_UpgradeTree.nodes.Speed.label>Velocidade</VVE_Prowler_UpgradeTree.nodes.Speed.label>
+  <VVE_Prowler_UpgradeTree.nodes.Speed.description>Melhore o motor do veículo, permitindo que alcance uma velocidade máxima maior.</VVE_Prowler_UpgradeTree.nodes.Speed.description>
+  <VVE_Prowler_UpgradeTree.nodes.Acceleration.label>Aceleração</VVE_Prowler_UpgradeTree.nodes.Acceleration.label>
+  <VVE_Prowler_UpgradeTree.nodes.Acceleration.description>Melhore as capacidades de troca de marcha da transmissão para aumentar ligeiramente a aceleração do veículo.</VVE_Prowler_UpgradeTree.nodes.Acceleration.description>
+  <VVE_Prowler_UpgradeTree.nodes.FuelConsumption.label>Consumo de Combustível</VVE_Prowler_UpgradeTree.nodes.FuelConsumption.label>
+  <VVE_Prowler_UpgradeTree.nodes.FuelConsumption.description>Melhore o sistema de escapamento do veículo, aumentando ligeiramente a eficiência de combustível.</VVE_Prowler_UpgradeTree.nodes.FuelConsumption.description>
+  <VVE_Prowler_UpgradeTree.nodes.FuelCapacity.label>Capacidade de Combustível</VVE_Prowler_UpgradeTree.nodes.FuelCapacity.label>
+  <VVE_Prowler_UpgradeTree.nodes.FuelCapacity.description>Aumente ligeiramente o tamanho do tanque de quimicombustível.</VVE_Prowler_UpgradeTree.nodes.FuelCapacity.description>
+
+  <VVE_Roadkill_UpgradeTree.nodes.CargoCapacity.label>Capacidade de Carga</VVE_Roadkill_UpgradeTree.nodes.CargoCapacity.label>
+  <VVE_Roadkill_UpgradeTree.nodes.CargoCapacity.description>Melhore ligeiramente a capacidade de carga do veículo.</VVE_Roadkill_UpgradeTree.nodes.CargoCapacity.description>
+  <VVE_Roadkill_UpgradeTree.nodes.Armor.label>Blindagem</VVE_Roadkill_UpgradeTree.nodes.Armor.label>
+  <VVE_Roadkill_UpgradeTree.nodes.Armor.description>Reforce ligeiramente a blindagem do veículo.</VVE_Roadkill_UpgradeTree.nodes.Armor.description>
+  <VVE_Roadkill_UpgradeTree.nodes.Speed.label>Velocidade</VVE_Roadkill_UpgradeTree.nodes.Speed.label>
+  <VVE_Roadkill_UpgradeTree.nodes.Speed.description>Melhore o motor do veículo, permitindo que alcance uma velocidade máxima maior.</VVE_Roadkill_UpgradeTree.nodes.Speed.description>
+  <VVE_Roadkill_UpgradeTree.nodes.Acceleration.label>Aceleração</VVE_Roadkill_UpgradeTree.nodes.Acceleration.label>
+  <VVE_Roadkill_UpgradeTree.nodes.Acceleration.description>Melhore as capacidades de troca de marcha da transmissão para aumentar ligeiramente a aceleração do veículo.</VVE_Roadkill_UpgradeTree.nodes.Acceleration.description>
+  <VVE_Roadkill_UpgradeTree.nodes.FuelConsumption.label>Consumo de Combustível</VVE_Roadkill_UpgradeTree.nodes.FuelConsumption.label>
+  <VVE_Roadkill_UpgradeTree.nodes.FuelConsumption.description>Melhore o sistema de escapamento do veículo, aumentando ligeiramente a eficiência de combustível.</VVE_Roadkill_UpgradeTree.nodes.FuelConsumption.description>
+  <VVE_Roadkill_UpgradeTree.nodes.FuelCapacity.label>Capacidade de Combustível</VVE_Roadkill_UpgradeTree.nodes.FuelCapacity.label>
+  <VVE_Roadkill_UpgradeTree.nodes.FuelCapacity.description>Aumente ligeiramente o tamanho do tanque de quimicombustível.</VVE_Roadkill_UpgradeTree.nodes.FuelCapacity.description>
+
+  <VVE_Traveller_UpgradeTree.nodes.CargoCapacity.label>Capacidade de Carga</VVE_Traveller_UpgradeTree.nodes.CargoCapacity.label>
+  <VVE_Traveller_UpgradeTree.nodes.CargoCapacity.description>Melhore ligeiramente a capacidade de carga do veículo.</VVE_Traveller_UpgradeTree.nodes.CargoCapacity.description>
+  <VVE_Traveller_UpgradeTree.nodes.Armor.label>Blindagem</VVE_Traveller_UpgradeTree.nodes.Armor.label>
+  <VVE_Traveller_UpgradeTree.nodes.Armor.description>Reforce ligeiramente a blindagem do veículo.</VVE_Traveller_UpgradeTree.nodes.Armor.description>
+  <VVE_Traveller_UpgradeTree.nodes.Speed.label>Velocidade</VVE_Traveller_UpgradeTree.nodes.Speed.label>
+  <VVE_Traveller_UpgradeTree.nodes.Speed.description>Melhore o motor do veículo, permitindo que alcance uma velocidade máxima maior.</VVE_Traveller_UpgradeTree.nodes.Speed.description>
+  <VVE_Traveller_UpgradeTree.nodes.Acceleration.label>Aceleração</VVE_Traveller_UpgradeTree.nodes.Acceleration.label>
+  <VVE_Traveller_UpgradeTree.nodes.Acceleration.description>Melhore as capacidades de troca de marcha da transmissão para aumentar ligeiramente a aceleração do veículo.</VVE_Traveller_UpgradeTree.nodes.Acceleration.description>
+  <VVE_Traveller_UpgradeTree.nodes.FuelConsumption.label>Consumo de Combustível</VVE_Traveller_UpgradeTree.nodes.FuelConsumption.label>
+  <VVE_Traveller_UpgradeTree.nodes.FuelConsumption.description>Melhore o sistema de escapamento do veículo, aumentando ligeiramente a eficiência de combustível.</VVE_Traveller_UpgradeTree.nodes.FuelConsumption.description>
+  <VVE_Traveller_UpgradeTree.nodes.FuelCapacity.label>Capacidade de Combustível</VVE_Traveller_UpgradeTree.nodes.FuelCapacity.label>
+  <VVE_Traveller_UpgradeTree.nodes.FuelCapacity.description>Aumente ligeiramente o tamanho do tanque de quimicombustível.</VVE_Traveller_UpgradeTree.nodes.FuelCapacity.description>
+</LanguageData>

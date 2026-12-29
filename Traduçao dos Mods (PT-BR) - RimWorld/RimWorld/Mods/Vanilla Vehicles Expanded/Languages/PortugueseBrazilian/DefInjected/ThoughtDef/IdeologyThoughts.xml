@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<VVE_Driving_Horrible.stages.0.label>pilotou um veículo terrestre</VVE_Driving_Horrible.stages.0.label>
+	<VVE_Driving_Horrible.stages.0.description>Estive em um veículo terrestre. Foi horrível.</VVE_Driving_Horrible.stages.0.description>
+	<VVE_Driving_Approved.stages.0.label>pilotou um veículo terrestre</VVE_Driving_Approved.stages.0.label>
+	<VVE_Driving_Approved.stages.0.description>Estive em um veículo terrestre. Gostei muito.</VVE_Driving_Approved.stages.0.description>
+	<VVE_Driving_Required.stages.0.label>fúria ao volante (mais de 1 dia)</VVE_Driving_Required.stages.0.label>
+	<VVE_Driving_Required.stages.0.description>Já faz um tempinho desde que peguei o volante de um veículo terrestre.</VVE_Driving_Required.stages.0.description>
+	<VVE_Driving_Required.stages.1.label>fúria ao volante (mais de 5 dias)</VVE_Driving_Required.stages.1.label>
+	<VVE_Driving_Required.stages.1.description>Preciso dirigir; estou ficando muito inquieto.</VVE_Driving_Required.stages.1.description>
+	<VVE_Driving_Required.stages.2.label>fúria ao volante (mais de 10 dias)</VVE_Driving_Required.stages.2.label>
+	<VVE_Driving_Required.stages.2.description>Chega; estou sentindo o chamado da estrada! Quero dirigir!</VVE_Driving_Required.stages.2.description>
+	<VVE_Driving_Required.stages.3.label>fúria ao volante (mais de 20 dias)</VVE_Driving_Required.stages.3.label>
+	<VVE_Driving_Required.stages.3.description>SOU AQUELE QUE ESCAPA DOS VIVOS E DOS MORTOS! ME DÊ MEU CARRO!</VVE_Driving_Required.stages.3.description>
+
+	<VVE_Flying_Horrible.stages.0.label>embarcou em um veículo aéreo</VVE_Flying_Horrible.stages.0.label>
+	<VVE_Flying_Horrible.stages.0.description>Estive em um veículo voador. Foi horrível.</VVE_Flying_Horrible.stages.0.description>
+	<VVE_Flying_Approved.stages.0.label>embarcou em um veículo aéreo</VVE_Flying_Approved.stages.0.label>
+	<VVE_Flying_Approved.stages.0.description>Estive em um veículo aéreo. Gostei muito.</VVE_Flying_Approved.stages.0.description>
+	<VVE_Flying_Required.stages.0.label>amor aos céus (mais de 1 dia)</VVE_Flying_Required.stages.0.label>
+	<VVE_Flying_Required.stages.0.description>Já faz um tempinho desde que atravessei os céus voando.</VVE_Flying_Required.stages.0.description>
+	<VVE_Flying_Required.stages.1.label>amor aos céus (mais de 5 dias)</VVE_Flying_Required.stages.1.label>
+	<VVE_Flying_Required.stages.1.description>Preciso voar; estou ficando muito inquieto.</VVE_Flying_Required.stages.1.description>
+	<VVE_Flying_Required.stages.2.label>amor aos céus (mais de 10 dias)</VVE_Flying_Required.stages.2.label>
+	<VVE_Flying_Required.stages.2.description>Chega; estou sentindo o chamado dos céus abertos! Quero voar!</VVE_Flying_Required.stages.2.description>
+	<VVE_Flying_Required.stages.3.label>amor aos céus (mais de 20 dias)</VVE_Flying_Required.stages.3.label>
+	<VVE_Flying_Required.stages.3.description>ÍCARO VOOU PERTO DEMAIS DO SOL, MAS VOU TE CATAPULTAR PARA LÁ SE NÃO PUDER VOAR LOGO!</VVE_Flying_Required.stages.3.description>
+
+	<VVE_Sailing_Horrible.stages.0.label>navegou em uma embarcação marítima</VVE_Sailing_Horrible.stages.0.label>
+	<VVE_Sailing_Horrible.stages.0.description>Estive em um veículo náutico. Foi horrível.</VVE_Sailing_Horrible.stages.0.description>
+	<VVE_Sailing_Approved.stages.0.label>navegou em uma embarcação marítima</VVE_Sailing_Approved.stages.0.label>
+	<VVE_Sailing_Approved.stages.0.description>Estive em uma embarcação marítima. Gostei muito.</VVE_Sailing_Approved.stages.0.description>
+	<VVE_Sailing_Required.stages.0.label>chamado das sereias (mais de 1 dia)</VVE_Sailing_Required.stages.0.label>
+	<VVE_Sailing_Required.stages.0.description>Já faz um tempinho desde que cavalguei as ondas.</VVE_Sailing_Required.stages.0.description>
+	<VVE_Sailing_Required.stages.1.label>chamado das sereias (mais de 5 dias)</VVE_Sailing_Required.stages.1.label>
+	<VVE_Sailing_Required.stages.1.description>Preciso navegar; estou ficando muito inquieto.</VVE_Sailing_Required.stages.1.description>
+	<VVE_Sailing_Required.stages.2.label>chamado das sereias (mais de 10 dias)</VVE_Sailing_Required.stages.2.label>
+	<VVE_Sailing_Required.stages.2.description>Chega; estou sentindo o chamado do mar aberto! Quero navegar!</VVE_Sailing_Required.stages.2.description>
+	<VVE_Sailing_Required.stages.3.label>chamado das sereias (mais de 20 dias)</VVE_Sailing_Required.stages.3.label>
+	<VVE_Sailing_Required.stages.3.description>EU SOU O SENHOR DO MEU DESTINO! EU SOU O CAPITÃO DA MINHA ALMA! PRECISO NAVEGAR!</VVE_Sailing_Required.stages.3.description>
+
+	<VVE_NeedRoomSize_Horrible.stages.0.label>interior confinado</VVE_NeedRoomSize_Horrible.stages.0.label>
+	<VVE_NeedRoomSize_Horrible.stages.0.description>Este lugar é tão pequeno. Me sinto um rato numa gaiola.</VVE_NeedRoomSize_Horrible.stages.0.description>
+	<VVE_NeedRoomSize_Horrible.stages.1.label>interior apertado</VVE_NeedRoomSize_Horrible.stages.1.label>
+	<VVE_NeedRoomSize_Horrible.stages.1.description>Este cômodo é pequeno demais. Queria ter mais espaço para me mover e respirar.</VVE_NeedRoomSize_Horrible.stages.1.description>
+	<VVE_NeedRoomSize_Horrible.stages.2.label>interior espaçoso</VVE_NeedRoomSize_Horrible.stages.2.label>
+	<VVE_NeedRoomSize_Horrible.stages.2.description>Este lugar é tão amplo que me sinto livre.</VVE_NeedRoomSize_Horrible.stages.2.description>
+</LanguageData>

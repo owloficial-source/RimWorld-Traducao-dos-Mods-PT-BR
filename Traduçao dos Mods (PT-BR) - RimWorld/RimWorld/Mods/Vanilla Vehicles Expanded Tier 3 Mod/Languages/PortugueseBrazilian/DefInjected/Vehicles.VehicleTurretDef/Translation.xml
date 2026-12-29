@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <Badger_MainTurret.label>metralhadora automática do Badger</Badger_MainTurret.label>
+  <Badger_MainTurret.description>Uma poderosa torreta montada no veículo de combate de infantaria Badger. Seus projéteis explosivos causam dano significativo à infantaria inimiga, mas sua baixa capacidade de perfuração é inferior contra alvos blindados e consume muita munição.</Badger_MainTurret.description>
+  <Burya_MainTurret.label>torreta de enxame de foguetes</Burya_MainTurret.label>
+  <Burya_MainTurret.description>Um poderoso sistema de lançamento múltiplo de foguetes montado na Burya, capaz de disparar barragens sobre uma área ampla. Só dispara após uma ordem. É muito eficaz contra grupos numerosos de combatentes leves, mas menos contra poucos alvos blindados. Disparos prolongados podem superaquecer e desativar a torreta.</Burya_MainTurret.description>
+  <Goliath_MilitaryTurret.label>torreta militar do Goliath</Goliath_MilitaryTurret.label>
+  <Goliath_MilitaryTurret.description>Uma torreta automática militar de canos duplos, normalmente montada em cápsulas Goliath. Requer aço para recondicionar os canos após uso intenso. Pode explodir quando danificada e possui ângulo limitado de disparo.</Goliath_MilitaryTurret.description>
+  <Goliath_SwarmTurret.label>artilharia do Goliath</Goliath_SwarmTurret.label>
+  <Goliath_SwarmTurret.description>Um lançador impreciso capaz de disparar duas barragens de foguetes sobre uma grande área. Só dispara após uma ordem. É eficaz contra grandes grupos de combatentes leves, mas menos contra poucos alvos blindados. Disparos prolongados podem superaquecer e desativar a torreta.</Goliath_SwarmTurret.description>
+  <Marshal_MainTurret.label>torreta principal</Marshal_MainTurret.label>
+  <Marshal_MainTurret.description>Um canhão de tanque grande e potente capaz de disparar projéteis explosivos a longa distância. Normalmente montado em tanques Marshal.</Marshal_MainTurret.description>
+  <Marshal_MountedTurret.label>torreta montada</Marshal_MountedTurret.label>
+  <Marshal_MountedTurret.description>Uma metralhadora leve montada em um tanque Marshal. Precisa ser recarregada com aço. Possui alcance curto, mas não apresenta problemas ao disparar contra inimigos que atacam o veículo em combate corpo a corpo.</Marshal_MountedTurret.description>
+  <Paladin_MainTurret.label>lançador de granadas de fumaça do Paladin</Paladin_MainTurret.label>
+  <Paladin_MainTurret.description>Um lançador de granadas de fumaça montado no VBT Paladin. Excelente para criar cobertura contra a infantaria, mas não possui capacidades ofensivas.</Paladin_MainTurret.description>
+  <Udar_MainTurret.label>artilharia do Udar</Udar_MainTurret.label>
+  <Udar_MainTurret.description>Uma artilharia gigantesca capaz de disparar vários tipos de projéteis a médias distâncias. Não pode disparar para outros mapas mundiais, mas a plataforma blindada móvel oferece grande versatilidade. Pode girar apenas 35 graus para cada lado. Normalmente montada no Udar.</Udar_MainTurret.description>
+</LanguageData>

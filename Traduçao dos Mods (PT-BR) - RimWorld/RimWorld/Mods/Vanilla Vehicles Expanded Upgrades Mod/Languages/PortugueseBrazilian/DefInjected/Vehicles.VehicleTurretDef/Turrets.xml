@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Prowler_MiniTurret.label>torre montada</Prowler_MiniTurret.label>
+  <Prowler_MiniTurret.description>Uma pequena torre montada em um veículo explorador Prowler. Só pode disparar um tiro por vez. Requer aço para recondicionar o cano após uso intenso.</Prowler_MiniTurret.description>
+  <Prowler_MiniTurret.fireModes.0.label>Disparo Único</Prowler_MiniTurret.fireModes.0.label>
+
+  <Roadkill_MainTurret_LongBarrel.label>canhão roadkill</Roadkill_MainTurret_LongBarrel.label>
+  <Roadkill_MainTurret_LongBarrel.fireModes.0.label>Disparo Único</Roadkill_MainTurret_LongBarrel.fireModes.0.label>
+  <Roadkill_MainTurret_ShortBarrel.label>canhão roadkill</Roadkill_MainTurret_ShortBarrel.label>
+  <Roadkill_MainTurret_ShortBarrel.fireModes.0.label>Disparo Único</Roadkill_MainTurret_ShortBarrel.fireModes.0.label>
+
+  <VVE_Bunsen_MainTurret_Short.label>lança-chamas de cano curto</VVE_Bunsen_MainTurret_Short.label>
+  <VVE_Bunsen_MainTurret_Short.description>Uma torre lança-chamas de curto alcance e leve blindagem, geralmente montada em tanques Bunsen. Recebe combustível diretamente do tanque de quimicombustível do veículo. É extremamente devastadora contra infantaria, mas tem dificuldade contra alvos blindados.</VVE_Bunsen_MainTurret_Short.description>
+  <VVE_Bunsen_MainTurret_Long.label>lança-chamas de cano longo</VVE_Bunsen_MainTurret_Long.label>
+  <VVE_Bunsen_MainTurret_Long.description>Uma torre lança-chamas de longo alcance e leve blindagem, geralmente montada em tanques Bunsen. Recebe combustível diretamente do tanque de quimicombustível do veículo. É extremamente devastadora contra infantaria, mas tem dificuldade contra alvos blindados.</VVE_Bunsen_MainTurret_Long.description>
+  <VVE_Bunsen_MainTurret_Long.fireModes.0.label>Jato de Fogo</VVE_Bunsen_MainTurret_Long.fireModes.0.label>
+  <VVE_Bunsen_MainTurret_Launcher.label>lança-chamas de longo alcance</VVE_Bunsen_MainTurret_Launcher.label>
+  <VVE_Bunsen_MainTurret_Launcher.description>Uma torre lança-chamas de longo alcance e leve blindagem, às vezes montada em tanques Bunsen. Recebe combustível diretamente do tanque de quimicombustível do veículo. É extremamente devastadora contra infantaria, mas tem dificuldade contra alvos blindados.</VVE_Bunsen_MainTurret_Launcher.description>
+
+  <Highwayman_MainTurret_Improved.fireModes.0.label>Automático</Highwayman_MainTurret_Improved.fireModes.0.label>
+</LanguageData>

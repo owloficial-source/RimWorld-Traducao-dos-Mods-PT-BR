@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <VVE_ClassicCarWreck.label>destroços de carro clássico</VVE_ClassicCarWreck.label>
+  <VVE_ClassicCarWreck.description>Um antigo carro clássico quebrado. Tudo que não virou ferrugem foi saqueado há muito tempo. Com recursos suficientes, pode ser restaurado em um Springbok.</VVE_ClassicCarWreck.description>
+  <VVE_SupercarWreck.label>destroços de supercarro</VVE_SupercarWreck.label>
+  <VVE_SupercarWreck.description>Um antigo supercarro quebrado. Tudo que não virou ferrugem foi saqueado há muito tempo. Com recursos suficientes, pode ser restaurado em um Lightning.</VVE_SupercarWreck.description>
+  <VVE_BattleTankWreck.label>destroços de tanque de batalha</VVE_BattleTankWreck.label>
+  <VVE_BattleTankWreck.description>Um antigo tanque de batalha quebrado. Tudo que não virou ferrugem foi saqueado há muito tempo. Com recursos suficientes, pode ser restaurado em um Marshal.</VVE_BattleTankWreck.description>
+  <VVE_LightArmoredVehicleWreck.label>destroços de veículo blindado leve</VVE_LightArmoredVehicleWreck.label>
+  <VVE_LightArmoredVehicleWreck.description>Um antigo veículo blindado leve quebrado. Tudo que não virou ferrugem foi saqueado há muito tempo. Com recursos suficientes, pode ser restaurado em um Paladin.</VVE_LightArmoredVehicleWreck.description>
+  <VVE_OffroadJeepWreck.label>destroços de jipe todo-terreno</VVE_OffroadJeepWreck.label>
+  <VVE_OffroadJeepWreck.description>Um antigo jipe todo-terreno quebrado. Tudo que não virou ferrugem foi saqueado há muito tempo. Com recursos suficientes, pode ser restaurado em um Nomad.</VVE_OffroadJeepWreck.description>
+  <VVE_HelicopterWreck.label>destroços de helicóptero</VVE_HelicopterWreck.label>
+  <VVE_HelicopterWreck.description>Um antigo helicóptero quebrado. Tudo que não virou ferrugem foi saqueado há muito tempo. Com recursos suficientes, pode ser restaurado em um Louie.</VVE_HelicopterWreck.description>
+  <VVE_TruckWreck.label>destroços de caminhão</VVE_TruckWreck.label>
+  <VVE_TruckWreck.description>Um antigo caminhão quebrado. Tudo que não virou ferrugem foi saqueado há muito tempo. Com recursos suficientes, pode ser restaurado em um Big Rig.</VVE_TruckWreck.description>
+  <VVE_ArtilleryWreck.label>destroços de artilharia</VVE_ArtilleryWreck.label>
+  <VVE_ArtilleryWreck.description>Uma antiga artilharia autopropulsada quebrada. Tudo que não virou ferrugem foi saqueado há muito tempo. Com recursos suficientes, pode ser restaurada em um Udar.</VVE_ArtilleryWreck.description>
+  <VVE_CargoHelicopterWreck.label>destroços de helicóptero de carga</VVE_CargoHelicopterWreck.label>
+  <VVE_CargoHelicopterWreck.description>Um antigo helicóptero de carga destruído. Tudo que não virou ferrugem foi saqueado há muito tempo. Com recursos suficientes, pode ser restaurado em um Cherokee.</VVE_CargoHelicopterWreck.description>
+  <VVE_RefrigeratedTruckWreck.label>destroços de caminhão frigorífico</VVE_RefrigeratedTruckWreck.label>
+  <VVE_RefrigeratedTruckWreck.description>Um antigo caminhão frigorífico quebrado. Tudo que não virou ferrugem foi saqueado há muito tempo. Com recursos suficientes, pode ser restaurado em um Hermano.</VVE_RefrigeratedTruckWreck.description>
+  <VVE_InfantryFightingVehicleWreck.label>destroços de veículo de combate de infantaria</VVE_InfantryFightingVehicleWreck.label>
+  <VVE_InfantryFightingVehicleWreck.description>Um antigo veículo de combate de infantaria quebrado. Tudo que não virou ferrugem foi saqueado há muito tempo. Com recursos suficientes, pode ser restaurado em um Badger.</VVE_InfantryFightingVehicleWreck.description>
+  <VVE_RocketArtilleryWreck.label>destroços de artilharia de foguetes</VVE_RocketArtilleryWreck.label>
+  <VVE_RocketArtilleryWreck.description>Um antigo caminhão de artilharia de foguetes quebrado. Tudo que não virou ferrugem foi saqueado há muito tempo. Com recursos suficientes, pode ser restaurado em uma Burya.</VVE_RocketArtilleryWreck.description>
+  <VVE_SiegePodWreck.label>destroços de cápsula de cerco</VVE_SiegePodWreck.label>
+  <VVE_SiegePodWreck.description>Uma antiga cápsula de cerco destruída. Tudo que não virou ferrugem foi saqueado há muito tempo. Com recursos suficientes, pode ser restaurada em um Goliath.</VVE_SiegePodWreck.description>
+  <Bullet_Badger_MainTurret.label>projétil anti-infantaria</Bullet_Badger_MainTurret.label>
+  <Bullet_Marshal_MainTurret.label>projétil explosivo</Bullet_Marshal_MainTurret.label>
+</LanguageData>
