@@ -41,7 +41,7 @@ Por isso, os nomes dessas pastas podem ser diferentes dos nomes originais utiliz
 
 **Recomendação:** Caso necessário, renomeie as pastas para corresponder aos nomes utilizados na sua instalação dos mods ou realize a instalação manual dos arquivos de tradução.
 
-#### Versão 1.0.2 — Próxima atualização
+#### Versão 1.0.2
 
 **Status:** Publicado
 
