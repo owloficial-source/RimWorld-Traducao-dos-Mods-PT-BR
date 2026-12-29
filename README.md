@@ -17,7 +17,7 @@ Atualmente, o projeto conta com traduções organizadas para os seguintes mods:
 - CombatReadinessCheck
 - Cyberpunk
 - FencesAndFloors
-- Fortifications Mod – Neolithic
+- Fortifications Mod Neolithic
 - Fortified Features Framework Mod
 - MachineGunDefence
 - Misc. Training
@@ -27,14 +27,17 @@ Atualmente, o projeto conta com traduções organizadas para os seguintes mods:
 - PrisonersDontHaveKeys
 - PrisonersShouldFearTurrets
 - QualityAndDurability
+- RunAndHide
 - SDBridges
 - ShowMeYourHands
 - SmarterDeconstructionAndMining
 - ThisRimOfMine
 - Vanilla Expanded Framework
 - Vanilla Vehicles Expanded
+- Vanilla Vehicles Expanded Tier 3 Mod
+- Vanilla Vehicles Expanded Upgrades Mod
 - VehiclesSkyranger
-- Worker's Assistant
+- Workers Assistant
 
 ## 📂 Organização
 

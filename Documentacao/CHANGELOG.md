@@ -24,4 +24,41 @@ As traduções continuarão recebendo atualizações sempre que forem identifica
 
 ### Próximas versões
 
-As futuras atualizações serão registradas neste documento, incluindo as traduções modificadas e os problemas corrigidos.
+#### Versão 1.0.1
+
+**Status:** Publicado
+
+### Alterações
+
+- Correção de arquivos de tradução dos mods.
+- Pequenos ajustes e melhorias nas traduções.
+
+### Aviso importante
+
+As pastas **Fortifications Mod Neolithic** e **Workers Assistant** tiveram seus nomes simplificados devido a problemas com caracteres especiais durante a compactação.
+
+Por isso, os nomes dessas pastas podem ser diferentes dos nomes originais utilizados por outros jogadores.
+
+**Recomendação:** Caso necessário, renomeie as pastas para corresponder aos nomes utilizados na sua instalação dos mods ou realize a instalação manual dos arquivos de tradução.
+
+#### Versão 1.0.2 — Próxima atualização
+
+**Status:** Publicado
+
+**Traduções adicionadas e revisadas:**
+
+- Vanilla Vehicles Expanded - Upgrades Mod
+- Vanilla Vehicles Expanded Tier 3 Mod
+- RunAndHide
+
+**Traduções atualizadas e revisadas:**
+
+- Vanilla Vehicles Expanded
+- VehiclesSkyranger
+- CharacterEditor
+
+### Aviso importante
+
+Os nomes de algumas pastas foram alterados e podem ser diferentes dos nomes originais utilizados por outros jogadores.
+
+**Recomendação:** Caso necessário, renomeie as pastas para corresponder aos nomes utilizados na sua instalação dos mods ou realize a instalação manual dos arquivos de tradução.

@@ -17,7 +17,7 @@ Todas as traduções abaixo foram traduzidas e revisadas. Correções e melhoria
 | 07 | CombatReadinessCheck | Traduzido e revisado |
 | 08 | Cyberpunk | Traduzido e revisado |
 | 09 | FencesAndFloors | Traduzido e revisado |
-| 10 | Fortifications Mod – Neolithic | Traduzido e revisado |
+| 10 | Fortifications Mod Neolithic | Traduzido e revisado |
 | 11 | Fortified Features Framework Mod | Traduzido e revisado |
 | 12 | MachineGunDefence | Traduzido e revisado |
 | 13 | Misc. Training | Traduzido e revisado |
@@ -27,14 +27,17 @@ Todas as traduções abaixo foram traduzidas e revisadas. Correções e melhoria
 | 17 | PrisonersDontHaveKeys | Traduzido e revisado |
 | 18 | PrisonersShouldFearTurrets | Traduzido e revisado |
 | 19 | QualityAndDurability | Traduzido e revisado |
-| 20 | SDBridges | Traduzido e revisado |
-| 21 | ShowMeYourHands | Traduzido e revisado |
-| 22 | SmarterDeconstructionAndMining | Traduzido e revisado |
-| 23 | ThisRimOfMine | Traduzido e revisado |
-| 24 | Vanilla Expanded Framework | Traduzido e revisado |
-| 25 | Vanilla Vehicles Expanded | Traduzido e revisado |
-| 26 | VehiclesSkyranger | Traduzido e revisado |
-| 27 | Worker's Assistant | Traduzido e revisado |
+| 20 | RunAndHide | Traduzido e revisado |
+| 21 | SDBridges | Traduzido e revisado |
+| 22 | ShowMeYourHands | Traduzido e revisado |
+| 23 | SmarterDeconstructionAndMining | Traduzido e revisado |
+| 24 | ThisRimOfMine | Traduzido e revisado |
+| 25 | Vanilla Expanded Framework | Traduzido e revisado |
+| 26 | Vanilla Vehicles Expanded | Traduzido e revisado |
+| 27 | Vanilla Vehicles Expanded Tier 3 Mod | Traduzido e revisado |
+| 28 | Vanilla Vehicles Expanded Upgrades Mod | Traduzido e revisado |
+| 29 | VehiclesSkyranger | Traduzido e revisado |
+| 30 | Workers Assistant | Traduzido e revisado |
 
 ## Manutenção
 
@@ -46,6 +49,6 @@ As traduções poderão receber atualizações para corrigir:
 - Inconsistências terminológicas.
 - Conteúdos adicionados em novas versões dos mods.
 
-**Total atual: 27 mods.**
+**Total atual: 30 mods.**
 
 Projeto comunitário independente, sem vínculo oficial com os desenvolvedores de RimWorld ou dos mods listados.
